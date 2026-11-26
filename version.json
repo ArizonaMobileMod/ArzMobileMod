@@ -1,0 +1,27 @@
+{
+  "versionCode": 1797,
+  "versionName": "v17.9.7",
+  "modBuild": 1,
+  "tag": "v17.9.7-b1",
+  "changelog": "Обновление до официальной версии v17.9.7 (1797): адаптация кнопки /menu на клавиатуре под все экраны + встроенное автообновление модов через GitHub + сохранение загрузки игрового кэша Аризоны.",
+  "variants": {
+    "mod32": {
+      "versionCode": 1797,
+      "modBuild": 1,
+      "url": "https://github.com/yuraarina5703-cloud/ArzMobileMod/releases/download/v17.9.7-b1/Arizona_Mod_32bit.apk",
+      "size": 211127020
+    },
+    "mod64": {
+      "versionCode": 1797,
+      "modBuild": 1,
+      "url": "https://github.com/yuraarina5703-cloud/ArzMobileMod/releases/download/v17.9.7-b1/Arizona_Mod_64bit.apk",
+      "size": 220565648
+    },
+    "lua64": {
+      "versionCode": 1797,
+      "modBuild": 1,
+      "url": "https://github.com/yuraarina5703-cloud/ArzMobileMod/releases/download/v17.9.7-b1/Arizona_Lua_64bit.apk",
+      "size": 220051324
+    }
+  }
+}
