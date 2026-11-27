@@ -1,27 +1,27 @@
 {
   "versionCode": 1797,
   "versionName": "v17.9.7",
-  "modBuild": 3,
-  "tag": "v17.9.7-b3",
-  "changelog": "Обновлена ссылка авто-обновлений на ArizonaMobileMod/ArzMobileMod (+ Альт-менеджер для всех 3 APK).",
+  "modBuild": 4,
+  "tag": "v17.9.7-b4",
+  "changelog": "Выбор аккаунта из Альт-менеджера в SweetConnect (/sc) с реконнектом и автологином для всех 3 APK.",
   "variants": {
     "mod32": {
       "versionCode": 1797,
-      "modBuild": 3,
-      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.7-b3/Arizona_Mod_32bit.apk",
+      "modBuild": 4,
+      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.7-b4/Arizona_Mod_32bit.apk",
       "size": 211139308
     },
     "mod64": {
       "versionCode": 1797,
-      "modBuild": 3,
-      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.7-b3/Arizona_Mod_64bit.apk",
+      "modBuild": 4,
+      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.7-b4/Arizona_Mod_64bit.apk",
       "size": 220582032
     },
     "lua64": {
       "versionCode": 1797,
-      "modBuild": 3,
-      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.7-b3/Arizona_Lua_64bit.apk",
-      "size": 220063612
+      "modBuild": 4,
+      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.7-b4/Arizona_Lua_64bit.apk",
+      "size": 220067708
     }
   }
 }
