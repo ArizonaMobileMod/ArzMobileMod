@@ -1,21 +1,21 @@
 {
   "versionCode": 1797,
   "versionName": "v17.9.7",
-  "modBuild": 9,
-  "tag": "v17.9.7-b9",
-  "changelog": "Обновление build 9 (Mod 32/64bit):\n\n• Чат и /pdlog: добавлен нативный перехват чата — предметы из чата логируются в PayDay Log, исправлен подсчёт AZ (не учитывает баланс).\n• Авто-Пиар (/piar): восстановлена автооплата рекламы в /vr (включая объявления про лавки и аренду), ручной /vr не оплачивается.\n• ArizonaHelper (/ah): добавлены Работы (Работа механика) автонажатие альт придействии с авто, автотриггеры чата для Механика (СТО) и Авто-Шара, улучшено скрытие баннеров при входе и сбор со склада.\n• Автообновление: исправлено обрезание кнопок в окне обновления.\n- Автошар может работать не коректно ( на фиксе)",
+  "modBuild": 10,
+  "tag": "v17.9.7-b10",
+  "changelog": "Обновление build 10 (Mod 32/64bit):\n\n• Лавка (Авто-продажа): исправлено зависание выставления товаров — если товар уже выставлен в лавке, скрипт пропускает его и продолжает выставлять остальные позиции.\n• AltManager: исправлены автоввод и автовход — при выборе аккаунта данные корректно обновляются и подставляются в окно авторизации вместо входа в предыдущий аккаунт.\n• ArizonaHelper (/ah): в раздел «Работы» добавлен «Ремонтник дорог» (авто-кликер для установки ограждения/забора и заливки бетона/асфальта), а также обновлена логика авто-кликера «Авто-Шар».",
   "variants": {
     "mod32": {
       "versionCode": 1797,
-      "modBuild": 9,
-      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.7-b9/Arizona_Mod_32bit.apk",
-      "size": 211278650
+      "modBuild": 10,
+      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.7-b10/Arizona_Mod_32bit.apk",
+      "size": 211282746
     },
     "mod64": {
       "versionCode": 1797,
-      "modBuild": 9,
-      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.7-b9/Arizona_Mod_64bit.apk",
-      "size": 220733660
+      "modBuild": 10,
+      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.7-b10/Arizona_Mod_64bit.apk",
+      "size": 220750044
     }
   }
 }
