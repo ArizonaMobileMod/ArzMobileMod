@@ -1,23 +1,23 @@
 {
   "versionCode": 1798,
   "versionName": "v17.9.8",
-  "modBuild": 1,
-  "tag": "v17.9.8-b1",
-  "changelog": "Обновление клиента до официальной версии v17.9.8 (1798, build 1):\n- Исправлен AltManager: корректная подстановка выбранного аккаунта при входе и безопасное хранение паролей.\n- Улучшена стабильность авто-скупки/продажи в /market, помощника /ah и учёта сделок в чате.\n- Повышена безопасность клиента, обновлений и защиты от подмены файлов.",
+  "modBuild": 2,
+  "tag": "v17.9.8-b2",
+  "changelog": "Исправление ложных срабатываний проверки целостности на Android:\n• Нативное получение путей base.apk и libclean_hook.so через JNI Context с fallback по /proc/self/maps\n• Точная фильтрация анти-хук проверки только по .so и исполняемым регионам памяти\n• Подробный диагностический код причины при блокировке доступа",
   "variants": {
     "mod32": {
       "versionCode": 1798,
-      "modBuild": 1,
-      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.8-b1/Arizona_Mod_32bit.apk",
+      "modBuild": 2,
+      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.8-b2/Arizona_Mod_32bit.apk",
       "size": 220118504,
-      "sha256": "f23e54de10645eb16fe2b5133814160eb6d3ba1c67389cc5c7c4d90b8d48dc3a"
+      "sha256": "0d76ba9605e152abd24dba1f216070704002218db66367285712e5acae224dfc"
     },
     "mod64": {
       "versionCode": 1798,
-      "modBuild": 1,
-      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.8-b1/Arizona_Mod_64bit.apk",
-      "size": 224322442,
-      "sha256": "0f66b8b93362f16acb58cad0e3376570ed05dacfdb3a6b6c66b8597f430d0165"
+      "modBuild": 2,
+      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.8-b2/Arizona_Mod_64bit.apk",
+      "size": 224326538,
+      "sha256": "1693d85f798d381f9a6bf08e0d1b0983752e8256b1eb5022af681ae1de523da3"
     }
   }
 }
