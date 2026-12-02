@@ -1,21 +1,23 @@
 {
-  "versionCode": 1797,
-  "versionName": "v17.9.7",
-  "modBuild": 10,
-  "tag": "v17.9.7-b10",
-  "changelog": "Обновление build 10 (Mod 32/64bit):\n\n• Лавка (Авто-продажа): исправлено зависание выставления товаров — если товар уже выставлен в лавке, скрипт пропускает его и продолжает выставлять остальные позиции.\n• AltManager: исправлены автоввод и автовход — при выборе аккаунта данные корректно обновляются и подставляются в окно авторизации вместо входа в предыдущий аккаунт.\n• ArizonaHelper (/ah): в раздел «Работы» добавлен «Ремонтник дорог» (авто-кликер для установки ограждения/забора и заливки бетона/асфальта), а также обновлена логика авто-кликера «Авто-Шар».",
+  "versionCode": 1798,
+  "versionName": "v17.9.8",
+  "modBuild": 1,
+  "tag": "v17.9.8-b1",
+  "changelog": "Обновление клиента до официальной версии v17.9.8 (1798, build 1):\n- Исправлен AltManager: корректная подстановка выбранного аккаунта при входе и безопасное хранение паролей.\n- Улучшена стабильность авто-скупки/продажи в /market, помощника /ah и учёта сделок в чате.\n- Повышена безопасность клиента, обновлений и защиты от подмены файлов.",
   "variants": {
     "mod32": {
-      "versionCode": 1797,
-      "modBuild": 10,
-      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.7-b10/Arizona_Mod_32bit.apk",
-      "size": 211282746
+      "versionCode": 1798,
+      "modBuild": 1,
+      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.8-b1/Arizona_Mod_32bit.apk",
+      "size": 220118504,
+      "sha256": "f23e54de10645eb16fe2b5133814160eb6d3ba1c67389cc5c7c4d90b8d48dc3a"
     },
     "mod64": {
-      "versionCode": 1797,
-      "modBuild": 10,
-      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.7-b10/Arizona_Mod_64bit.apk",
-      "size": 220750044
+      "versionCode": 1798,
+      "modBuild": 1,
+      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.8-b1/Arizona_Mod_64bit.apk",
+      "size": 224322442,
+      "sha256": "0f66b8b93362f16acb58cad0e3376570ed05dacfdb3a6b6c66b8597f430d0165"
     }
   }
 }
