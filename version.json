@@ -1,23 +1,25 @@
 {
   "versionCode": 1798,
   "versionName": "v17.9.8",
-  "modBuild": 3,
-  "tag": "v17.9.8-b3",
-  "changelog": "Улучшение стабильности и производительности:\n• Устранена зависимость от libc++_shared.so (исправлена ошибка [not_loaded])\n• Убраны подвисания и ANR при запуске — проверка целостности и подписей вынесена в фон, кэшированы ID элементов UI\n• Однократная проверка доступа после авторизации (ник + UID), без ложных блокировок при входе и временной недоступности сети",
+  "modBuild": 4,
+  "tag": "v17.9.8-b4",
+  "changelog": "Исправлена совместимость с эмуляторами, понятные коды ошибок, продление сессии и RSA-подпись version.json",
   "variants": {
     "mod32": {
       "versionCode": 1798,
-      "modBuild": 3,
-      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.8-b3/Arizona_Mod_32bit.apk",
+      "modBuild": 4,
+      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.8-b4/Arizona_Mod_32bit.apk",
       "size": 220118504,
-      "sha256": "64acae307bee21eb6219c8cf86cf20ebbf269b987ddfe19df21bfea5bc66a501"
+      "sha256": "15810c5ca4cb49c34a280724cef114186d7badd42fe43c37f697f8650376a907"
     },
     "mod64": {
       "versionCode": 1798,
-      "modBuild": 3,
-      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.8-b3/Arizona_Mod_64bit.apk",
+      "modBuild": 4,
+      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.8-b4/Arizona_Mod_64bit.apk",
       "size": 224330634,
-      "sha256": "abd77981b70f473fd3a184d202d9359789c8ff6ff8710e84cb186b2c4b45aaf4"
+      "sha256": "d9d1d1cb485677348accff73a51cb982986e2ee2d709e8721a42a2aa3a465fa4"
     }
-  }
+  },
+  "sigAlg": "RSA-SHA256-V1",
+  "sig": "ATT576nL15iIZXxpbQoH92lu4+QGBrUlf4exQjgORwJ/DEFEi2detH8q1gMA7ACHaq26Cv6CivIl5Zhln2t9RaRbePO0xhGRbeoJNZBkGIEONt/RpbBTa5g0wWAk5gJRTjelofWvBRX4vCSxkJldAkOPaAsLkGP/4viYdRvf1mZsTKQNG9FFjwtpFJRHXYQesjjc6rlz793jyQNChq85RpTkH/z+sEJp7qVaENNxZu0wRfWpi1xxQLzxDX6QMJcbIsMsCv+UgPPbfynpgZWmhq0YffZhORuPMmTqWSpqAOwtt3AR6Jn8H+2s+gweucMqUg0+7z5VvlFXMBgvvOd+4Q=="
 }
