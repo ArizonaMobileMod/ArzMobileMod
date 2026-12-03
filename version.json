@@ -1,25 +1,25 @@
 {
   "versionCode": 1798,
   "versionName": "v17.9.8",
-  "modBuild": 5,
-  "tag": "v17.9.8-b5",
-  "changelog": "Обновление клиента до официальной версии v17.9.8 (1798), сборка #5.",
+  "modBuild": 6,
+  "tag": "v17.9.8-b6",
+  "changelog": "Обновлена логика автоконфига Market, теперь заоблачных цен не будет\nИсправлена ошибка с БП\nДобавлен Сбор майнинга через флешку майнера в /ah - Майнинг",
   "variants": {
     "mod32": {
       "versionCode": 1798,
-      "modBuild": 5,
-      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.8-b5/Arizona_Mod_32bit.apk",
-      "size": 220134888,
-      "sha256": "fd05a8802b98a18f3ae99151ed82c30fd624a17c6169b8eaf2e67b968f5fc0e5"
+      "modBuild": 6,
+      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.8-b6/Arizona_Mod_32bit.apk",
+      "size": 220216808,
+      "sha256": "ec2db62821fcb86fdb0d05b0ad7c5a2a7aee77e59972d5e0de300f32b2093da8"
     },
     "mod64": {
       "versionCode": 1798,
-      "modBuild": 5,
-      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.8-b5/Arizona_Mod_64bit.apk",
-      "size": 224334730,
-      "sha256": "cca978186bd721078513e6dcd0589dbd720099d090ce56d6e309b1ac48ded77a"
+      "modBuild": 6,
+      "url": "https://github.com/ArizonaMobileMod/ArzMobileMod/releases/download/v17.9.8-b6/Arizona_Mod_64bit.apk",
+      "size": 224416650,
+      "sha256": "9bb136d28110337258a7f1cc8f3b3df6681bd73067ffaca03ca7282b3d2720b9"
     }
   },
   "sigAlg": "RSA-SHA256-V1",
-  "sig": "fpubDrsCSqgDw0k7TPvsIu+7JoXfW6fQTC6oN5wfluUNPQ8RB/Ea7f7TRnYQ4AltODYcFBDZ401c9HsT2QRSG/BuMgPpzg0L5gaQZ2BtyozZvuhidE0E/JKvFJ9xBm4qTKf2P2JaUkfs4/ScTddSFQW88vWp88d9VriZhyoYnQbFSbr/gBx+iFKdG9xbFN6ZAvRw2Lg1p6HvaHmf8dSyy6TJ9uptGyFJlKa8f82KAkfzAsF/Uog+zE3g1AOACjxpbGC8Z6urCzA8e+9uEe2HhK4K0vhzOTXJ1A1AI/LjjLilZAa8etJTJUlOQCaBPurwAz/HJubRe0pIjPfxzRUaLA=="
+  "sig": "PHkBpArZAqxp3L/rkF1xgLSATk4qvLMSnnRZzzrwJHLRKvEsutdPcVih35fJE90JLzqlzHdA80cpJJ8oUhKSqVgVw3TEo66HUPsop1ZV3+TiqbaLrHnLWEO6X6BrK7D2SRok7tJY+foAMgGTm50kFDp+zWbYo3il8yNDrLMSmp1zxKquKOv3sgluUcIzUJw1XHGESyNrj7KgLQL3K0KMS89bOAIJWRQsvWKuplXbobwzsgaYvq7EnMZ5mbn5Ec3vQCrdTkhmgGE7RxzTLMNeY61rPXKRO0BecEHKNM1gK2DGPC5F52sTe5LXxIx0J2S8ZEJpzR5YKLYClpnqA+CBfQ=="
 }
